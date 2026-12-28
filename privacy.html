@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Oncefelt — Privacy Policy · 隐私政策</title>
+  <meta name="description" content="How Oncefelt for iPhone uses photos, optional HealthKit data and Apple services, and how to manage access or delete local data.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fffcfa; --ink: #292027; --body: #50474d; --muted: #71636a;
+      --accent: #893956; --line: #e8dade; --mist: #f9e2e9; --panel: #fff6f6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #110f11; --ink: #faf2f3; --body: #dfd6da; --muted: #bcaeb5;
+        --accent: #f1bace; --line: #43363f; --mist: #432630; --panel: #241b21;
+      }
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0; color: var(--body); background: var(--paper);
+      background-image: radial-gradient(ellipse 38rem 24rem at 75% 0, var(--mist), transparent);
+      background-repeat: no-repeat;
+      font: 1.0625rem/1.7 system-ui, -apple-system, sans-serif;
+    }
+    article { width: min(43rem, 90%); margin: auto; padding-bottom: 2rem; overflow-wrap: anywhere }
+    #zh:not(:target), #zh:target ~ #en { display: none }
+    header, nav, footer, .brand, .email { display: flex; align-items: center; flex-wrap: wrap }
+    header, footer { justify-content: space-between; gap: .6rem; padding: 1.25rem 0; font-size: .94rem }
+    header { border-bottom: 1px solid var(--line) }
+    nav { gap: 1.25rem }
+    a { color: var(--accent); text-underline-offset: .22em; text-decoration-thickness: 1px }
+    a:hover { text-decoration-thickness: 2px }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px }
+    header a, footer a { padding: .6rem 0 }
+    h1, h2, strong, summary, .brand { color: var(--ink) }
+    h1, h2, .brand { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; font-weight: 500 }
+    .brand { gap: .65rem; font-size: 1.5rem; letter-spacing: -.03em }
+    .brand::before {
+      content: ""; width: 2.15rem; height: 2.15rem; border-radius: 28%;
+      background: radial-gradient(circle at 48% 47%, #fff 3%, #edcdb9 10%, transparent 12%),
+        radial-gradient(circle, transparent 19%, #fff9 21%, #bd6d8326 30%, #fff9 34%, transparent 36%),
+        radial-gradient(circle, transparent 47%, #fff8 50%, #c07c8930 57%, transparent 62%),
+        linear-gradient(145deg, #fff1ea, #e5aabe);
+      box-shadow: inset 0 0 0 1px #aa607023, 0 3px 8px #8f47551a;
+    }
+    h1 { font-size: clamp(2.65rem, 8vw, 4.25rem); letter-spacing: -.045em; margin: .22em 0 .33em; line-height: 1.1 }
+    h2 { font-size: 1.65rem; margin: 1.5em 0 .45em; line-height: 1.3; letter-spacing: -.025em }
+    :lang(zh-Hans) :is(h1,h2) { letter-spacing: .025em; font-weight: 600 }
+    p { margin: .65em 0 }
+    .meta { margin-top: clamp(2rem, 8vw, 4rem); font-size: .92rem; font-weight: 550; color: var(--muted) }
+    .intro { font-size: 1.18rem; color: var(--ink); line-height: 1.55 }
+    .contact { background: var(--panel); border: 1px solid var(--line); padding: 1.2rem 1.4rem; border-radius: 1.15rem; margin: 1.6rem 0 }
+    .contact p { margin-bottom: 0; font-size: .96rem }
+    .email { gap: .6rem; font-weight: 600; font-size: 1.1rem }
+    footer { border-top: 1px solid var(--line); margin-top: 2.8rem; color: var(--muted) }
+    @media (max-width: 31rem) {
+      body { font-size: 1rem }
+      nav { gap: .85rem }
+      .brand { font-size: 1.28rem; gap: .45rem }
+      .brand::before { width: 1.85rem; height: 1.85rem }
+      .contact { padding: 1rem }
+      .email { font-size: 1rem }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <article id="zh" lang="zh-Hans">
+    <header>
+      <span class="brand">Oncefelt</span>
+      <nav>
+        <a href="support.html#zh">技术支持</a>
+        <a href="#en" lang="en">English</a>
+      </nav>
+    </header>
+    <p class="meta">生效日期 · 2026 年 12 月 28 日</p>
+    <h1>隐私政策</h1>
+    <p class="intro">Oncefelt 每天在你的 iPhone 上挑选一段照片回忆，无需注册账号。我们没有接收你相册或健康数据的服务器。应用没有广告、第三方统计 SDK 或跨应用追踪。</p>
+
+    <h2>照片与人物</h2>
+    <p>你可以选择允许 Oncefelt 读取的照片和视频。应用根据画面、日期、相机信息、收藏状态和照片中的拍摄位置寻找回忆及相关视频，并在本机识别场景、人物、文字和重复画面。在支持的设备上，Apple 的端侧模型还能为人脸分组、辅助选片、润色文案或调整相框。你为人物组添加的名称保留在本机。</p>
+    <p>更改收藏状态会同步更新系统「照片」。保存明信片会在相册中新增一份副本。如果你使用 iCloud 照片，Apple 可能下载原件或同步变更。分享时由你选择接收人或应用，请先检查画面、文案、日期和地名。</p>
+
+    <h2>Apple 健康与 HealthKit</h2>
+    <p><strong>「健康与心情」默认关闭，由你选择是否开启，仅申请读取权限。</strong>经你授权，Oncefelt 可读取近期心境、睡眠时长、当天步数、近期体能训练时长，以及出生日期中的年份。这些信息在本机用于选片和调整文案语气。应用可能在本机暂存精力偏低或充沛等概括性判断，以便在提醒前重新评估选片。</p>
+    <p>Oncefelt 不写入「健康」，不会把 HealthKit 数据发送给开发者或第三方，也不会出售这些数据或将其用于广告、营销或数据挖掘。你可以在 Oncefelt 中关闭「健康与心情」。如要逐项撤权，请打开「健康」App，点个人头像，在 App 列表中选择 Oncefelt。</p>
+
+    <h2>日历、通讯录和位置</h2>
+    <p>经你许可，Oncefelt 可读取近期日程的标题、日期和地点，以及联系人的姓名、生日和纪念日，在本机匹配往日场景和人物。你也可以在本机设置出生年份或年龄段，用来调整文案风格。</p>
+    <p><strong>附近回忆。</strong>授权定位后，应用可在本机比较当前位置与照片拍摄地点，寻找附近的回忆。</p>
+    <p><strong>地名查询。</strong>「解析拍摄城市名」默认开启。应用可能将照片中保存的拍摄坐标，或当前可用的位置，发送给 Apple 地图服务，用于查询城市、时区或公共地标。坐标可能包含精确位置。你可以在「设置 → 回忆偏好」中关闭此功能。单独撤销定位权限不会移除照片已有的坐标。</p>
+    <p><strong>天气感知。</strong>开启后，应用把坐标舍入到 0.1°，向 Apple WeatherKit 查询当前天气，或根据拍摄日期和地点查询历史天气。后台更新可在 24 小时内复用经过舍入的当前位置。关闭天气感知会清除此位置。Apple 服务遵循<a href="https://www.apple.com/legal/privacy/szh/">《Apple 隐私政策》</a>。</p>
+
+    <h2>本机保留的数据与删除方式</h2>
+    <p>Oncefelt 在本机保存照片和人物索引、近期选片记录、偏好、文案以及待展示的回忆预览。随着使用，应用会更新或替换缓存的回忆。应用和小组件在本机共享预览及选片信息。本地提醒、小组件和壁纸快捷指令可能在屏幕上显示照片或文字，旁人也可能看到。</p>
+    <p>你可在 iPhone 设置中调整应用权限。选择「暂时尘封这一段」可让回忆退出后续筛选，相册原件仍会保留。要删除人物分组和标注，请在 Oncefelt 设置中选择「人物记忆管理 → 清空人物索引」。要删除学习记录，请选择「隐私与尘封 → 重置回声偏好」。</p>
+    <p>要移除应用的本机文件和缓存，请从 iPhone 删除 App。「照片」和「健康」中的原始资料仍会保留。已保存的明信片、已分享的副本和已设置的壁纸需要另外移除。系统钥匙串中的部分小组件设置可能保留。</p>
+
+    <h2>本网站和支持邮件</h2>
+    <p>本网站不使用追踪脚本或广告 Cookie。托管服务商 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> 会出于安全目的记录访问者的 IP 地址。</p>
+    <p>如果你发来邮件，邮件服务商会将你的邮箱地址和来信内容转交给我们。我们仅用这些资料处理你的请求，并在跟进所需或法律要求的期限内保留。请勿发送私人照片或健康记录。</p>
+    <div class="contact">
+      <a class="email" href="mailto:medal-brier.5b@icloud.com?subject=Oncefelt%20Privacy">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/>
+        </svg>
+        medal-brier.5b@icloud.com
+      </a>
+      <p>有隐私问题或希望删除支持邮件记录时，请通过此邮箱联系我们。我们无法访问你 iPhone 上的本机文件。</p>
+    </div>
+    <p>我们不会在知情的情况下收集儿童个人信息。政策如有更新，会在本页公布并标明新的生效日期。</p>
+    <footer>
+      <span>© 2026 Oncefelt</span>
+      <a href="support.html#zh">技术支持 →</a>
+    </footer>
+  </article>
+
+  <article id="en" lang="en">
+    <header>
+      <span class="brand">Oncefelt</span>
+      <nav>
+        <a href="support.html">Support</a>
+        <a href="#zh" lang="zh-Hans">简体中文</a>
+      </nav>
+    </header>
+    <p class="meta">Effective December 28, 2026</p>
+    <h1>Privacy Policy</h1>
+    <p class="intro">Oncefelt chooses a daily photo memory on your iPhone. You don’t need an account. We run no servers that receive your photo library or health data. The app has no ads, analytics SDKs or cross-app tracking.</p>
+
+    <h2>Photos and people</h2>
+    <p>You choose which photos and videos Oncefelt can read. It uses images, dates, camera details, favorites and embedded locations to find memories and related clips. On-device analysis checks scenes, people, text and duplicates. On supported devices, local Apple models can group faces, help choose photos and refine captions or framing. Names you assign to groups stay on your device.</p>
+    <p>Changing a favorite updates Photos. Saving a postcard adds a copy to Photos. If you use iCloud Photos, Apple may download originals or sync changes. When you share a card, you choose the recipient or app. Check the image, caption, date and place before sharing.</p>
+
+    <h2>Apple Health and HealthKit</h2>
+    <p><strong>Health &amp; Mood is optional, off by default and read-only.</strong> With your permission, Oncefelt can read recent State of Mind entries, sleep duration, today’s steps, recent workout duration and the year from your date of birth. It uses these details on your iPhone to select a memory and adjust the tone of its caption. A general cue such as low or high energy may be cached locally to reconsider the selection before a reminder.</p>
+    <p>Oncefelt never writes to Health, sends HealthKit data to us or third parties, sells it, or uses it for advertising, marketing or data mining. To stop using it, turn off Health &amp; Mood in Oncefelt. To revoke individual permissions, open Health, tap your profile and select Oncefelt under Apps.</p>
+
+    <h2>Calendar, contacts and location</h2>
+    <p>With your permission, Oncefelt looks at upcoming event titles, dates and places, and contact names, birthdays and anniversaries. It matches these on your device with past occasions and people. You may also set a birth year or age group locally to personalize the writing style.</p>
+    <p><strong>Nearby memories.</strong> If you allow location access, Oncefelt can compare your current location with where your photos were taken.</p>
+    <p><strong>Place names.</strong> Resolve Photo Cities is on by default. It may send the coordinates stored in a photo, or your current location if available, to Apple’s mapping services for a city, time zone or public landmark. These coordinates can be precise. Turn this off in Settings → Memory Preferences. Revoking location access alone does not remove coordinates already in photos.</p>
+    <p><strong>Weather.</strong> If enabled, Oncefelt sends coordinates rounded to 0.1° to Apple WeatherKit for current conditions or historical weather at a photo’s place and date. It can reuse the rounded current location for up to 24 hours for background updates. Turning Weather off clears that location. Apple’s services follow the <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a>.</p>
+
+    <h2>What stays on your iPhone</h2>
+    <p>Oncefelt keeps local photo and people indexes, recent selections, preferences, captions and previews for upcoming memories. It refreshes or replaces cached selections as you use the app. The app and its widget share previews and selection details on your device. Local reminders, widgets and wallpaper shortcuts can show photos or text to anyone who can see your screen.</p>
+    <p>You can change app permissions in iPhone Settings. “Seal This Memory” excludes a memory from future selections without deleting the original. In Oncefelt Settings, use Clear People Index in People Memories or Reset Echo Learning in Privacy &amp; Hidden Memories to erase those records.</p>
+    <p>To remove the app’s local files and caches, delete the app from your iPhone. This leaves the originals in Photos and Health intact. Remove saved cards, shared copies and existing wallpapers separately. Some widget settings in the system keychain may persist.</p>
+
+    <h2>This website and support email</h2>
+    <p>These pages use no tracking scripts or advertising cookies. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> hosts them and logs visitor IP addresses for security.</p>
+    <p>If you email us, we receive your email address and what you send through the mail services that deliver your message. We use that information only to handle your request and keep it only as long as needed for follow-up or as required by law. Please leave out private photos and health records.</p>
+    <div class="contact">
+      <a class="email" href="mailto:medal-brier.5b@icloud.com?subject=Oncefelt%20Privacy">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/>
+        </svg>
+        medal-brier.5b@icloud.com
+      </a>
+      <p>Contact us about privacy or to request deletion of support correspondence. We can’t access files stored on your iPhone.</p>
+    </div>
+    <p>We do not knowingly collect personal information from children. We will post any changes to this policy here with a new effective date.</p>
+    <footer>
+      <span>© 2026 Oncefelt</span>
+      <a href="support.html">Support →</a>
+    </footer>
+  </article>
+</main>
+</body>
+</html>
