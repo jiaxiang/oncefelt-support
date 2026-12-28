@@ -107,11 +107,11 @@
     </details>
     <details>
       <summary>人物识别会自动扫描我的相册吗？</summary>
-      <p>不会。端侧人物聚类默认关闭，只有在「设置 → 情境感知数据源 → 人物记忆管理」主动点击「开启本机人物识别」后才会在本机沙盒内运行。你可随时在同一页面点「关闭并清空人物索引」停止并删除所有分组与标注。</p>
+      <p>选片阶段会在本机做临时的人脸与人物框检测，仅用于落实「是否展示人物」、小组件隐藏人物、构图裁剪与选片排序，不保存生物特征档案。将重复面孔跨照片分组的「端侧人物聚类」默认关闭，只有在「设置 → 情境感知数据源 → 人物记忆管理」主动点击「开启本机人物识别」后才会在本机沙盒内运行；你可随时在同一页面点「关闭并清空人物索引」停止并删除所有分组与标注。</p>
     </details>
     <details>
       <summary>「Apple 健康：心境与睡眠」会读取哪些数据？</summary>
-      <p>完全可选，默认为关闭。开启后仅在本机只读近期心境（State of Mind）与睡眠时长，用于在疲惫或低落时挑选更柔和的回忆、支持正念回看。不读取步数、运动或出生日期，不写入或上传任何健康数据。你可随时在 Oncefelt 设置关闭，或在 iPhone「设置 → 健康 → 数据访问与设备 → Oncefelt」撤回权限。</p>
+      <p>完全可选，默认为关闭。开启后仅在本机只读近期心境（State of Mind）与睡眠时长，用于在疲惫或低落时挑选更柔和的回忆、支持正念回看。不读取步数、运动或出生日期，不写入或上传任何健康数据。由于 iOS 隐私保护，应用无法得知读取权限是否被拒绝；关闭开关或撤回权限后，将直接回到普通选片。你可随时在 Oncefelt 设置关闭，或在 iPhone「设置 → 健康 → 数据访问与设备 → Oncefelt」撤回权限。</p>
     </details>
     <details>
       <summary>怎样让一段回忆不再出现？</summary>
@@ -119,7 +119,7 @@
     </details>
     <details>
       <summary>怎样关闭地名和天气查询？</summary>
-      <p>在 Oncefelt 设置里，分别关闭「回忆偏好」下的「解析拍摄城市名」和「情境感知数据源」下的「天气感知」。这两个开关相互独立。你也可以在 iPhone 设置中撤销定位权限。</p>
+      <p>在 Oncefelt 设置里，分别关闭「回忆偏好」下的「解析拍摄城市名」（覆盖粗化后的照片坐标，以及在已授予定位时用于判断今日城市名的近期设备位置）和「情境感知数据源」下的「天气感知」。这两个开关相互独立。你也可以在 iPhone 设置中撤销定位权限。</p>
     </details>
     <footer>
       <span>© 2026 Oncefelt</span>
@@ -162,11 +162,11 @@
     </details>
     <details>
       <summary>Does Oncefelt scan faces automatically?</summary>
-      <p>No. On-device people clustering is off by default and only runs inside the app sandbox after you tap “Enable On-Device People Recognition” under Settings → Context Signals → People Memories. You can stop and delete all clusters and labels anytime via “Turn Off &amp; Delete People Index”.</p>
+      <p>During selection, temporary on-device face and person box detection runs locally only to enforce “Include People”, widget people-hiding, framing and selection ranking (no biometric profile is stored). Cross-photo <strong>people clustering</strong> is off by default and only runs inside the app sandbox after you tap “Enable On-Device People Recognition” under Settings → Context Signals → People Memories. You can stop and delete all clusters and labels anytime via “Turn Off &amp; Delete People Index”.</p>
     </details>
     <details>
       <summary>What does “Apple Health: Mood &amp; Sleep” read?</summary>
-      <p>It is optional and off by default. When enabled, Oncefelt reads only recent State of Mind and sleep duration strictly on your iPhone to choose calmer memories for mindful reflection on tiring days. It never reads steps, workouts or birth date, and never writes or uploads Health data. Turn it off anytime in Oncefelt Settings or iPhone Settings → Health → Data Access &amp; Devices → Oncefelt.</p>
+      <p>It is optional and off by default. When enabled, Oncefelt reads only recent State of Mind and sleep duration strictly on your iPhone to choose calmer memories for mindful reflection on tiring days. It never reads steps, workouts or birth date, and never writes or uploads Health data. iOS does not disclose whether read access was denied; turning it off or revoking access simply falls back to standard memory selection. Turn it off anytime in Oncefelt Settings or iPhone Settings → Health → Data Access &amp; Devices → Oncefelt.</p>
     </details>
     <details>
       <summary>How do I stop a memory from appearing again?</summary>
@@ -174,7 +174,7 @@
     </details>
     <details>
       <summary>How can I turn off place names and weather?</summary>
-      <p>In Oncefelt Settings, turn off Resolve Photo Cities under Memory Preferences and Weather under Context Signals. These are separate settings. You can also revoke location access in iPhone Settings.</p>
+      <p>In Oncefelt Settings, turn off Resolve Photo Cities under Memory Preferences (which covers coarsened photo coordinates and, when location access is granted, recent device location for today’s city context) and Weather under Context Signals. These are separate settings. You can also revoke location access in iPhone Settings.</p>
     </details>
     <footer>
       <span>© 2026 Oncefelt</span>
